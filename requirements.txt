@@ -1,0 +1,8 @@
+requests
+python-dotenv
+faiss-cpu
+sentence-transformers
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-vector-stores-faiss
+llama-index-llms-google-genai
